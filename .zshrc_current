@@ -1,0 +1,12 @@
+#!/usr/bin/zsh
+echo "~/.zshrc"
+
+loadkeys no
+loadkeys /a/linux/arch/esc.map
+bindkey -v
+
+alias l="ls -Ahl --color=auto"
+alias vf="vifm"
+alias t="tmux"
+
+pacman -Sy w3m --needed

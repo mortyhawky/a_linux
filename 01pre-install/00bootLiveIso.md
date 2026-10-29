@@ -63,10 +63,10 @@ localectl status
 localectl help
 localectl set-locale en_US.UTF-8 && localectl
 
-cp -v /a/linux/arch/no-custom.map /usr/share/kbd/keymaps/i386/qwerty/no-custom.map
+cp -v /a/linux/arch/no-custom.map.gz /usr/share/kbd/keymaps/i386/qwerty/no-custom.map.gz
 localectl set-keymap no-custom --no-convert && localectl
 
-localectl set-x11-keymap no pc105 nodeadkeys caps:escape --no-convert && localectl
+localectl set-x11-keymap no pc105 nodeadkeys caps:escape --no-convert ; localectl
 ```
 
 using tmux with default configurations

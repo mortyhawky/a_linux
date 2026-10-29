@@ -29,7 +29,7 @@ wget https://archlinux.org/iso/$ARCH_VERSION/sha256sums.txt && l
 wget https://archlinux.org/iso/$ARCH_VERSION/b2sums.txt     && l
 
 wget https://mirror.neuf.no/archlinux/iso/\
-2026.07.01/archlinux-$ARCH_VERSION-x86_64.iso     && l
+$ARCH_VERSION/archlinux-$ARCH_VERSION-x86_64.iso     && l
 ```
 
 Or simply run the script:

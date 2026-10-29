@@ -1,0 +1,12 @@
+# Ctrl + Alt + r
+bind-key -Troot M-C-r source-file ~/.tmux.conf\; display-message "Sourced"
+
+bind-key -Troot M-| split-window -h
+bind-key -Troot M-` split-window -h 	\; display-message "Alt+| split V"
+bind-key -Troot M-- split-window -v
+bind-key -Troot M-/ split-window -v     \; display-message "Alt+- split H" 
+
+bind-key -Troot M-h select-pane -L
+bind-key -Troot M-j select-pane -D
+bind-key -Troot M-k select-pane -U
+bind-key -Troot M-l select-pane -R
