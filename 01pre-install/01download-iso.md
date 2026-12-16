@@ -23,15 +23,18 @@ grep -i --color clipboard $XDG_CONFIG_HOME/nvim/lua/morty/options.lua
 ctrl+n to toggle numbers in nvim
 Download iso and verification data
 ```bash
-wget "https://mirror.archlinux.no/iso/${ARCH_VERSION}/\
-archlinux-${ARCH_VERSION}-x86_64.iso.sig"
+ping -c4 "https://mirror.archlinux.no"
+wget "https://mirror.archlinux.no/iso/${ARCH_VERSION}/archlinux-${ARCH_VERSION}-x86_64.iso.sig"
 
-wget https://archlinux.org/iso/$ARCH_VERSION/sha256sums.txt && l
-wget https://archlinux.org/iso/$ARCH_VERSION/b2sums.txt     && l
+ping -c4 -4 "fastly.mirror.pkgbuild.com"
+wget "https://fastly.mirror.pkgbuild.com/iso/${ARCH_VERSION}/archlinux-${ARCH_VERSION}-x86_64.iso.sig"
 
-wget https://mirror.neuf.no/archlinux/iso/\
-$ARCH_VERSION/archlinux-$ARCH_VERSION-x86_64.iso     && l
+wget https://archlinux.org/iso/$ARCH_VERSION/sha256sums.txt && ll
+wget https://archlinux.org/iso/$ARCH_VERSION/b2sums.txt     && ll
+
+wget "https://mirror.neuf.no/archlinux/iso/${ARCH_VERSION}/archlinux-${ARCH_VERSION}-x86_64.iso"
+ll
 ```
 
-Or simply run the script:
+Or run the script:
 01-download-iso.sh
