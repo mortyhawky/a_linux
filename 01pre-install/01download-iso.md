@@ -3,6 +3,7 @@
 
 Prepare environment
 ```bash
+echo $ARCH_VERSION
 export ARCH_VERSION="$(date +%Y.%m).01"\
 && echo $ARCH_VERSION
 
