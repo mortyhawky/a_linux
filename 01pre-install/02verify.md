@@ -1,5 +1,5 @@
 #### 1.2 Verify signature
-- [ISO PGP](https://archlinux.org/download/#checksums)
+ [ISO PGP](https://archlinux.org/download/#checksums)
 
 ```bash
 cd /a/linux/arch/01pre-install/ && ls -AGhlv --color
